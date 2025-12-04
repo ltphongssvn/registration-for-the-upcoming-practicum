@@ -66,4 +66,4 @@ end
 gem "jsbundling-rails"
 gem "cssbundling-rails"
 
-gem "dotenv-rails", "~> 3.1"
+gem "dotenv-rails", "~> 3.2"
